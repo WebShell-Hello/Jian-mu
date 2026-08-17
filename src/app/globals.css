@@ -1,0 +1,106 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --obsidian-base: 220 18% 96%;
+  --obsidian-muted: 220 14% 91%;
+  --obsidian-panel: 220 15% 94%;
+  --obsidian-sidebar: 220 13% 90%;
+  --obsidian-topbar: 220 13% 88%;
+  --obsidian-raised: 220 13% 84%;
+  --obsidian-line: 220 10% 78%;
+  --obsidian-text: 222 22% 13%;
+  --obsidian-soft: 220 8% 35%;
+  --obsidian-faint: 220 7% 48%;
+  --obsidian-dim: 220 6% 55%;
+  --obsidian-accent: 266 65% 57%;
+}
+
+.dark {
+  --obsidian-base: 0 0% 10%;
+  --obsidian-muted: 0 0% 18%;
+  --obsidian-panel: 0 0% 15%;
+  --obsidian-sidebar: 0 0% 15%;
+  --obsidian-topbar: 0 0% 20%;
+  --obsidian-raised: 0 0% 23%;
+  --obsidian-line: 0 0% 20%;
+  --obsidian-text: 0 0% 73%;
+  --obsidian-soft: 0 0% 63%;
+  --obsidian-faint: 0 0% 50%;
+  --obsidian-dim: 0 0% 39%;
+  --obsidian-accent: 258 100% 75%;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  overflow: hidden;
+  background: hsl(var(--obsidian-base));
+  color: hsl(var(--obsidian-text));
+  font-family:
+    ui-sans-serif,
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.ProseMirror {
+  min-height: 100%;
+  outline: none;
+}
+
+.ProseMirror h1 {
+  margin: 0 0 1.1rem;
+  font-size: 2rem;
+  line-height: 1.15;
+  font-weight: 700;
+}
+
+.ProseMirror h2 {
+  margin: 1.8rem 0 0.75rem;
+  font-size: 1.35rem;
+  line-height: 1.25;
+  font-weight: 650;
+}
+
+.ProseMirror p,
+.ProseMirror li {
+  color: hsl(var(--obsidian-text));
+  line-height: 1.75;
+}
+
+.ProseMirror blockquote {
+  margin: 1.2rem 0;
+  border-left: 3px solid hsl(var(--obsidian-accent));
+  padding-left: 1rem;
+  color: hsl(var(--obsidian-faint));
+}
+
+.ProseMirror pre {
+  overflow: auto;
+  border: 1px solid hsl(var(--obsidian-line));
+  border-radius: 8px;
+  background: hsl(var(--obsidian-muted));
+  padding: 0.9rem;
+}
+
+.ProseMirror ul {
+  margin: 0.75rem 0;
+  padding-left: 1.5rem;
+}

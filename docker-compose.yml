@@ -1,0 +1,22 @@
+services:
+  jm-web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: jm-web
+    command: npm run dev
+    ports:
+      - "3001:3000"
+    volumes:
+      - .:/app
+      - jm-web-node-modules:/app/node_modules
+      - jm-web-next:/app/.next
+    environment:
+      NEXT_TELEMETRY_DISABLED: "1"
+    restart: unless-stopped
+
+volumes:
+  jm-web-node-modules:
+    name: jm-web-node-modules
+  jm-web-next:
+    name: jm-web-next
